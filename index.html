@@ -54,6 +54,11 @@ body.show-ui #bar{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 #bar .num{font-variant-numeric:tabular-nums;font-size:14px;color:#cbd1dc;padding:0 8px;min-width:64px;text-align:center}
 #bar .sep{width:1px;height:22px;background:rgba(255,255,255,.15);margin:0 4px}
 #bar svg{width:18px;height:18px}
+/* 메뉴 한 줄: 글자 길이만큼 넓어지고, 좁은 화면에서는 함께 줄어듭니다 */
+#bar{width:max-content;max-width:calc(100vw - 12px);box-sizing:border-box;white-space:nowrap}
+#bar>*{flex:none;white-space:nowrap}
+@media (max-width:930px){#bar button{box-sizing:border-box}#bar{gap:clamp(0px,.5vw,4px);padding:6px 8px}#bar button{min-width:30px;padding:0 clamp(4px,1vw,8px);font-size:clamp(11px,1.75vw,14px)}#bar .num{min-width:44px;padding:0 2px;font-size:clamp(11px,1.75vw,14px)}#bar .sep{margin:0 2px}}
+@media (max-width:600px){#bSpot,#bZoom,#bLaser,#bPres,#bar .sep{display:none!important}#bar{gap:clamp(0px,.6vw,4px)}#bar button{min-width:36px;padding:0 clamp(5px,2vw,10px);font-size:13px}#bar .num{font-size:13px}}
 
 /* screens */
 .screen{position:fixed;inset:0;z-index:40;opacity:0;pointer-events:none;transition:opacity .45s}
