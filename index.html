@@ -276,7 +276,7 @@ body.idle #vbar{opacity:0;pointer-events:none}
 </div>
 <div style="display:flex;flex-direction:column;gap:20px;height:686px">
 <div style="flex:1;display:flex;flex-direction:column;gap:18px;background:#FFFFFF;border-radius:24px;padding:28px 32px;border-top:8px solid #C99A00">
-<p style="font-size:34px;font-weight:800;color:#141A24">최종 결정은 사람이 한다</p>
+<p style="font-size:34px;font-weight:800;color:#141A24">대본만 넣으면 영상이 뚝딱</p>
 <div style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly;gap:12px">
 <div style="display:flex;flex-direction:row;gap:16px"><p style="font-size:30px;font-weight:800;line-height:1.25;color:#8A6B00">1</p><p style="flex:1;font-size:26px;line-height:1.42">기관이나 학교에는 <b style="color:#141A24">영상이 필요한 날</b>인 졸업식, 스승의 날, 학교 축제, 연수, 행사 등 다양한 소식과 안내까지 그때마다 누군가는 편집 프로그램과 씨름해야 했음</p></div>
 <div style="display:flex;flex-direction:row;gap:16px"><p style="font-size:30px;font-weight:800;line-height:1.25;color:#8A6B00">2</p><p style="flex:1;font-size:26px;line-height:1.42">대본을 붙여 넣거나, 만들고 싶은 영상을 한 줄로 적으면 <b style="color:#141A24">무엇을 전할지에만 집중</b></p></div>
@@ -738,7 +738,7 @@ setInterval(() => {
 /* ---------- 안내 영상 ---------- */
 const vbox = $('#vid'), vel = $('#vid video'), vseek = $('#vSeek'), vtime = $('#vTime');
 let vOpen = false; const vUrl = [];
-const loadVideo = async i => new URL('videos/' + (i + 1) + '.mp4?v=3', location.href).href;
+const loadVideo = async i => new URL('videos/' + (i + 1) + '.mp4?v=4', location.href).href;
 const mmss = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
 async function openVideo(i){
   if (vOpen) return; vOpen = true; step = stepCount[cur]; vbox.classList.add('on'); document.body.classList.remove('show-ui');
