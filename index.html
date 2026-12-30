@@ -744,7 +744,7 @@ setInterval(() => {
 /* ---------- 안내 영상 ---------- */
 const vbox = $('#vid'), vel = $('#vid video'), vseek = $('#vSeek'), vtime = $('#vTime');
 let vOpen = false; const vUrl = [];
-const loadVideo = async i => new URL('videos/' + (i + 1) + '.mp4?v=8', location.href).href;
+const loadVideo = async i => new URL('videos/' + (i + 1) + '.mp4?v=9', location.href).href;
 const mmss = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
 async function openVideo(i){
   if (vOpen) return; vOpen = true; step = stepCount[cur]; vbox.classList.add('on'); document.body.classList.remove('show-ui');
